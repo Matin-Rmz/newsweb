@@ -1,0 +1,16 @@
+﻿@model List<ViewModel.SliderViewModels>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="row">
+
+    @await Component.InvokeAsync("SliderIndex")
+
+
+    <!-- last news -->
+    @await Component.InvokeAsync("LastNewsIndex")
+
+
+    <!-- End last news -->
+</div>

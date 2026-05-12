@@ -1,0 +1,31 @@
+﻿@model List<ViewModel.SliderViewModels>
+
+@if (Model.Any())
+{
+    <!-- slider -->
+    <div class="news-slider border-radius">
+        <div id="slider-one" class="owl-carousel">
+            @foreach (var item in Model)
+            {
+                <!-- each item -->
+                <div class="item">
+                    <img src="/Images/News/@item.ImageName">
+                    <div class="left-side">
+                        <h2> <a href="">@item.Title</a> </h2>
+                        <p>
+                            @item.ShortDecription
+                        </p>
+                        <span> <i class="fa fa-calendar"></i> انتشار : @item.CreateDate</span>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+                <!-- end each item -->
+            }
+
+
+
+        </div>
+        <a href="" class="news-archive"> <i class="icons icon-doc-1"></i> آرشیو کامل خبرها </a>
+    </div>
+    <!-- End slider -->
+}

@@ -1,0 +1,16 @@
+﻿@model DataLayer.NewsGroup
+
+<div class="row">
+    <div class="col-lg-12">
+        <form method="post" style="padding:2%;">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">نام دسته بندی</label>
+                <input type="text" class="form-control" id="GroupName" name="GroupName" aria-describedby="emailHelp">
+                
+            </div>
+            <p class="text-danger">@ViewBag.Message</p>
+            <button type="submit" class="btn btn-primary">ثبت</button>
+        </form>
+        
+    </div>
+</div>

@@ -1,0 +1,31 @@
+﻿@model ViewModel.LoginViewModel
+
+<div class="row">
+
+    <ul class="breadcrumb">
+        <li class="breadcrumb-item"><a href="/">خانه </a></li>
+        
+        <li class="breadcrumb-item active"> ورود به سایت </li>
+    </ul>
+    <div>
+        <p class="text-danger text-center">
+            @ViewBag.Message
+        </p>
+        <form method="post">
+            <div class="mb-3">
+                <label for="UserName" class="form-label">نام کاربری</label>
+                <input type="text" name="UserName" class="form-control" id="UserName" aria-describedby="UserName">
+                
+            </div>
+            <div class="mb-3">
+                <label for="Password" class="form-label">رمز عبور</label>
+                <input type="password" class="form-control" id="Password" name="Password">
+            </div>
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="RememberMe" name="RememberMe">
+                <label class="form-check-label" for="RememberMe">مرا به خاطر بسپار</label>
+            </div>
+            <button type="submit" class="btn btn-primary">ورود به سایت</button>
+        </form>
+    </div>
+</div>

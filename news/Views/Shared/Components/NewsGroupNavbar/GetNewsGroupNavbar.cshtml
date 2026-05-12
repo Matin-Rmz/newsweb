@@ -1,0 +1,13 @@
+﻿@model List<ViewModel.NewsGroupLayotItemViewModel>
+
+@if (Model.Any())
+{
+    <ul>
+        @foreach (var item in Model)
+        {
+            <li><a href="/Archive/@item.GroupID">@item.GroupName</a></li>
+
+        }
+        
+    </ul>
+}
